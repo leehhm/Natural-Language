@@ -1,0 +1,223 @@
+{
+  "model": "C",
+  "encoder": {
+    "cache_version": 1,
+    "checkpoint": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+    "chunking": "nonoverlapping_whole_words",
+    "dtype": "float32",
+    "empty_or_oversized_word": "unk",
+    "hidden_size": 768,
+    "layer": "last",
+    "max_positions": 512,
+    "model": "allenai/scibert_scivocab_uncased",
+    "pooling": "first_subword",
+    "tokenizers_version": "0.22.2",
+    "torch_version": "2.13.0+cpu",
+    "transformers_version": "4.57.6"
+  },
+  "train_sha256": "39bcbebac5ab8a01fcc60385303c2447caa6c67f454d08b777625bdde5400c01",
+  "labels": [
+    "O",
+    "B-Chemical",
+    "I-Chemical",
+    "B-Disease",
+    "I-Disease"
+  ],
+  "sources": [
+    "tag-DictCore-Chemical",
+    "tag-DictCore-Chemical-Exact",
+    "tag-DictCore-Disease",
+    "tag-DictCore-Disease-Exact",
+    "tag-Element, Ion, or Isotope",
+    "tag-Organic Chemical",
+    "tag-Antibiotic",
+    "tag-Disease or Syndrome",
+    "tag-BodyTerms",
+    "tag-Acronyms",
+    "tag-Damage",
+    "tag-Disease",
+    "tag-Disorder",
+    "tag-Lesion",
+    "tag-Syndrome",
+    "tag-ChemicalSuffixes",
+    "tag-CancerLike",
+    "tag-DiseaseSuffixes",
+    "tag-DiseasePrefixes",
+    "tag-Induced",
+    "tag-Vitamin",
+    "tag-Acid",
+    "tag-OtherPOS",
+    "tag-StopWords",
+    "tag-CommonOther",
+    "tag-Punctuation",
+    "link-PossessivePhrase",
+    "link-HyphenatedPrefix",
+    "link-PostHyphen",
+    "link-ExtractedPhrase"
+  ],
+  "settings": {
+    "epochs": 20,
+    "pretrain_epochs": 5,
+    "batch_size": 8,
+    "lr": 0.001,
+    "seed": 42
+  },
+  "device": "cpu",
+  "torch_version": "2.13.0+cpu",
+  "documents": 500,
+  "initialization": "train weak-span consensus with unit pseudocounts",
+  "history": [
+    {
+      "stage": "initialization",
+      "epoch": 0,
+      "document": "train:0",
+      "transition_probability_mse": 9.71933900473232e-07,
+      "emission_probability_mse": 7.163593807035795e-08
+    },
+    {
+      "stage": "pretrain",
+      "epoch": 1,
+      "probability_mse": 0.0001720577600226037
+    },
+    {
+      "stage": "pretrain",
+      "epoch": 2,
+      "probability_mse": 1.203706573155221e-06
+    },
+    {
+      "stage": "pretrain",
+      "epoch": 3,
+      "probability_mse": 6.524500563881849e-08
+    },
+    {
+      "stage": "pretrain",
+      "epoch": 4,
+      "probability_mse": 1.4496223203405838e-08
+    },
+    {
+      "stage": "pretrain",
+      "epoch": 5,
+      "probability_mse": 4.316760041937887e-09
+    },
+    {
+      "stage": "em",
+      "epoch": 1,
+      "negative_q_per_token": 0.403036247860955,
+      "weak_observation_nll_per_token": 0.3754326005828483
+    },
+    {
+      "stage": "em",
+      "epoch": 2,
+      "negative_q_per_token": 0.24640323759056976,
+      "weak_observation_nll_per_token": 0.2239815428392746
+    },
+    {
+      "stage": "em",
+      "epoch": 3,
+      "negative_q_per_token": 0.20763536280566625,
+      "weak_observation_nll_per_token": 0.18715276388062568
+    },
+    {
+      "stage": "em",
+      "epoch": 4,
+      "negative_q_per_token": 0.18450064240338904,
+      "weak_observation_nll_per_token": 0.16674279119607283
+    },
+    {
+      "stage": "em",
+      "epoch": 5,
+      "negative_q_per_token": 0.16860526168838857,
+      "weak_observation_nll_per_token": 0.1525000566170923
+    },
+    {
+      "stage": "em",
+      "epoch": 6,
+      "negative_q_per_token": 0.15699518367933726,
+      "weak_observation_nll_per_token": 0.1423398148139525
+    },
+    {
+      "stage": "em",
+      "epoch": 7,
+      "negative_q_per_token": 0.1476215542033786,
+      "weak_observation_nll_per_token": 0.13371544579923664
+    },
+    {
+      "stage": "em",
+      "epoch": 8,
+      "negative_q_per_token": 0.14059904614767765,
+      "weak_observation_nll_per_token": 0.12765847757308954
+    },
+    {
+      "stage": "em",
+      "epoch": 9,
+      "negative_q_per_token": 0.13479553547268092,
+      "weak_observation_nll_per_token": 0.12220312671498113
+    },
+    {
+      "stage": "em",
+      "epoch": 10,
+      "negative_q_per_token": 0.12975712594207742,
+      "weak_observation_nll_per_token": 0.11753859191656024
+    },
+    {
+      "stage": "em",
+      "epoch": 11,
+      "negative_q_per_token": 0.1252573294032006,
+      "weak_observation_nll_per_token": 0.11325741502756873
+    },
+    {
+      "stage": "em",
+      "epoch": 12,
+      "negative_q_per_token": 0.12136857423468299,
+      "weak_observation_nll_per_token": 0.10978193442795771
+    },
+    {
+      "stage": "em",
+      "epoch": 13,
+      "negative_q_per_token": 0.11840484383095584,
+      "weak_observation_nll_per_token": 0.10715671868673877
+    },
+    {
+      "stage": "em",
+      "epoch": 14,
+      "negative_q_per_token": 0.11501674052635655,
+      "weak_observation_nll_per_token": 0.103955528378531
+    },
+    {
+      "stage": "em",
+      "epoch": 15,
+      "negative_q_per_token": 0.11127308343003729,
+      "weak_observation_nll_per_token": 0.10039161587009919
+    },
+    {
+      "stage": "em",
+      "epoch": 16,
+      "negative_q_per_token": 0.10894593433222231,
+      "weak_observation_nll_per_token": 0.0982312087104096
+    },
+    {
+      "stage": "em",
+      "epoch": 17,
+      "negative_q_per_token": 0.10677905548162894,
+      "weak_observation_nll_per_token": 0.09625456802544205
+    },
+    {
+      "stage": "em",
+      "epoch": 18,
+      "negative_q_per_token": 0.10392869393482311,
+      "weak_observation_nll_per_token": 0.09339560347948546
+    },
+    {
+      "stage": "em",
+      "epoch": 19,
+      "negative_q_per_token": 0.10220269345809059,
+      "weak_observation_nll_per_token": 0.09186755813184085
+    },
+    {
+      "stage": "em",
+      "epoch": 20,
+      "negative_q_per_token": 0.10035362724675082,
+      "weak_observation_nll_per_token": 0.09003771720519951
+    }
+  ]
+}

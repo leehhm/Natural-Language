@@ -1,0 +1,203 @@
+{
+  "split": "test",
+  "selected_model": "B",
+  "documents": 500,
+  "test_sha256": "75d2782cae876909654d76b1b888c7df8dd60b3c738c70b16050c122099e47ae",
+  "selection_sha256": "ff4cab8aa0c6ef541b7cb5d075fad79cb0013a2d6e8970f5b6408799113f8a3f",
+  "checkpoint_sha256": {
+    "A": "533841a4f97cfe5828b2ca0a7a99cfe065cdc1a39477efdebbec658f9af70180",
+    "B": "e2a1e2662626a149876f65cdb105d863345ec5794636a38a186f7630f6c01991",
+    "C": "e4371502a381c8c18f0f921a8f8f455f6bad2f8aeea1f21947d794e2a6482835"
+  },
+  "encoder": {
+    "cache_version": 1,
+    "checkpoint": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+    "chunking": "nonoverlapping_whole_words",
+    "dtype": "float32",
+    "empty_or_oversized_word": "unk",
+    "hidden_size": 768,
+    "layer": "last",
+    "max_positions": 512,
+    "model": "allenai/scibert_scivocab_uncased",
+    "pooling": "first_subword",
+    "tokenizers_version": "0.22.2",
+    "torch_version": "2.13.0+cpu",
+    "transformers_version": "4.57.6"
+  },
+  "models": {
+    "A": {
+      "all": {
+        "tp": 6053,
+        "fp": 541,
+        "fn": 3666,
+        "precision": 0.9179557173187747,
+        "recall": 0.6228006996604589,
+        "f1": 0.7421075216085331
+      },
+      "Chemical": {
+        "tp": 4019,
+        "fp": 271,
+        "fn": 1295,
+        "precision": 0.9368298368298368,
+        "recall": 0.7563041023710952,
+        "f1": 0.8369429404414828
+      },
+      "Disease": {
+        "tp": 2034,
+        "fp": 270,
+        "fn": 2371,
+        "precision": 0.8828125,
+        "recall": 0.46174801362088536,
+        "f1": 0.606349679534953
+      },
+      "oov_entity": {
+        "tp": 2066,
+        "fp": 238,
+        "fn": 1609,
+        "precision": 0.8967013888888888,
+        "recall": 0.5621768707482994,
+        "f1": 0.6910854657969561
+      },
+      "iv_entity": {
+        "tp": 3987,
+        "fp": 303,
+        "fn": 2057,
+        "precision": 0.9293706293706294,
+        "recall": 0.6596624751819987,
+        "f1": 0.7716276369266499
+      },
+      "tokens": 112315,
+      "token_accuracy": 0.9538975203668254,
+      "oov_tokens": 12941,
+      "oov_token_accuracy": 0.8555753032995904,
+      "source_coverage": {
+        "covered": {
+          "gold": 7718,
+          "tp": 6053,
+          "recall": 0.784270536408396
+        },
+        "uncovered": {
+          "gold": 2001,
+          "tp": 0,
+          "recall": 0.0
+        }
+      }
+    },
+    "B": {
+      "all": {
+        "tp": 7934,
+        "fp": 729,
+        "fn": 1785,
+        "precision": 0.9158490130439801,
+        "recall": 0.8163391295400761,
+        "f1": 0.8632357741268633
+      },
+      "Chemical": {
+        "tp": 4518,
+        "fp": 351,
+        "fn": 796,
+        "precision": 0.9279112754158965,
+        "recall": 0.8502070003763643,
+        "f1": 0.8873612884218796
+      },
+      "Disease": {
+        "tp": 3416,
+        "fp": 378,
+        "fn": 989,
+        "precision": 0.9003690036900369,
+        "recall": 0.7754824063564132,
+        "f1": 0.8332723502866203
+      },
+      "oov_entity": {
+        "tp": 2506,
+        "fp": 311,
+        "fn": 1169,
+        "precision": 0.8895988640397586,
+        "recall": 0.6819047619047619,
+        "f1": 0.7720271102895871
+      },
+      "iv_entity": {
+        "tp": 5428,
+        "fp": 418,
+        "fn": 616,
+        "precision": 0.9284981183715361,
+        "recall": 0.8980807412309728,
+        "f1": 0.9130361648444071
+      },
+      "tokens": 112315,
+      "token_accuracy": 0.9694786983038775,
+      "oov_tokens": 12941,
+      "oov_token_accuracy": 0.887025732169075,
+      "source_coverage": {
+        "covered": {
+          "gold": 7718,
+          "tp": 7543,
+          "recall": 0.9773257320549366
+        },
+        "uncovered": {
+          "gold": 2001,
+          "tp": 391,
+          "recall": 0.19540229885057472
+        }
+      }
+    },
+    "C": {
+      "all": {
+        "tp": 7133,
+        "fp": 632,
+        "fn": 2586,
+        "precision": 0.9186091435930457,
+        "recall": 0.7339232431320095,
+        "f1": 0.8159460077785404
+      },
+      "Chemical": {
+        "tp": 4167,
+        "fp": 292,
+        "fn": 1147,
+        "precision": 0.93451446512671,
+        "recall": 0.7841550621001129,
+        "f1": 0.8527575974623964
+      },
+      "Disease": {
+        "tp": 2966,
+        "fp": 340,
+        "fn": 1439,
+        "precision": 0.897156684815487,
+        "recall": 0.6733257661748013,
+        "f1": 0.7692906237842044
+      },
+      "oov_entity": {
+        "tp": 2374,
+        "fp": 301,
+        "fn": 1301,
+        "precision": 0.8874766355140187,
+        "recall": 0.6459863945578231,
+        "f1": 0.7477165354330708
+      },
+      "iv_entity": {
+        "tp": 4759,
+        "fp": 331,
+        "fn": 1285,
+        "precision": 0.9349705304518664,
+        "recall": 0.7873924553275976,
+        "f1": 0.854858990479612
+      },
+      "tokens": 112315,
+      "token_accuracy": 0.963059252993812,
+      "oov_tokens": 12941,
+      "oov_token_accuracy": 0.876671045514257,
+      "source_coverage": {
+        "covered": {
+          "gold": 7718,
+          "tp": 6823,
+          "recall": 0.8840373153666753
+        },
+        "uncovered": {
+          "gold": 2001,
+          "tp": 310,
+          "recall": 0.1549225387306347
+        }
+      }
+    }
+  }
+}

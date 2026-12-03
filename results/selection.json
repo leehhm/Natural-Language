@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "selected_model": "B",
+  "criterion": "highest validation exact-match entity micro-F1",
+  "tie_break": [
+    "A",
+    "B",
+    "C"
+  ],
+  "validation_f1": {
+    "A": 0.762393373717394,
+    "B": 0.8757140480283956,
+    "C": 0.8308371066991757
+  },
+  "encoder": {
+    "cache_version": 1,
+    "checkpoint": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+    "chunking": "nonoverlapping_whole_words",
+    "dtype": "float32",
+    "empty_or_oversized_word": "unk",
+    "hidden_size": 768,
+    "layer": "last",
+    "max_positions": 512,
+    "model": "allenai/scibert_scivocab_uncased",
+    "pooling": "first_subword",
+    "tokenizers_version": "0.22.2",
+    "torch_version": "2.13.0+cpu",
+    "transformers_version": "4.57.6"
+  },
+  "settings": {
+    "A": {
+      "epochs": 10,
+      "pseudocount": 1
+    },
+    "B": {
+      "epochs": 20,
+      "pretrain_epochs": 5,
+      "batch_size": 8,
+      "lr": 0.001,
+      "seed": 42
+    },
+    "C": {
+      "epochs": 20,
+      "pretrain_epochs": 5,
+      "batch_size": 8,
+      "lr": 0.001,
+      "seed": 42
+    }
+  },
+  "fingerprints": {
+    "train_sha256": "39bcbebac5ab8a01fcc60385303c2447caa6c67f454d08b777625bdde5400c01",
+    "valid_sha256": "ec471df88e7b63d2a64ed35150d73c55af86652a940c54341dc2da95d71f680a",
+    "vocab_sha256": "c154163e94f3fd5165f10ffabed9e718b0e792184986180c505a80cc0aad9014",
+    "data_stats_sha256": "4a5535e9b2c23d2db3eeb2bd21e9a99c67538e8f8cde5b48da41f01ed3ac7782",
+    "checkpoints": {
+      "A": "533841a4f97cfe5828b2ca0a7a99cfe065cdc1a39477efdebbec658f9af70180",
+      "B": "e2a1e2662626a149876f65cdb105d863345ec5794636a38a186f7630f6c01991",
+      "C": "e4371502a381c8c18f0f921a8f8f455f6bad2f8aeea1f21947d794e2a6482835"
+    },
+    "training_reports": {
+      "A": "ade3aef62187111ee70c6f625314e34ba06679d974e10d8a8fdade27fada42cb",
+      "B": "1aeb6cb9550999ffaeb2cc8f4389d476f7a13e83f269da9098ef36605d5eb744",
+      "C": "ce736d697426b2b858b45569ba3fb3b745b6ff4296a82319298b290e0c5e992f"
+    },
+    "validation_reports": {
+      "A": "ee45f5439fdd256de29edbef3d5f780e41da04b294f398ede1cced5c666b8e5a",
+      "B": "90dd7f4d59f95e556e8947abea0e07222da97a8a8a4e0a08a0818dabf3354afc",
+      "C": "d9d9a30d1ed8c55b8b422187fe1b6d763828aa7ea3c59308cf73802b18af6471"
+    }
+  }
+}

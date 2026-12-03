@@ -1,0 +1,2173 @@
+{
+  "split": "test",
+  "documents": 500,
+  "failed_documents": 448,
+  "exact_match": {
+    "tp": 7934,
+    "fp": 729,
+    "fn": 1785,
+    "precision": 0.9158490130439801,
+    "recall": 0.8163391295400761,
+    "f1": 0.8632357741268633
+  },
+  "error_components_by_kind": {
+    "spurious": 411,
+    "missed": 1449,
+    "boundary": 269,
+    "type": 23,
+    "boundary_and_type": 14
+  },
+  "sampling": "one error per distinct failed document; round-robin by error kind, rarest first; SHA-256 of document ID and offsets orders candidates within each kind",
+  "offsets": "zero-based original document token offsets; end exclusive",
+  "bio_labels": [
+    "O",
+    "B-Chemical",
+    "I-Chemical",
+    "B-Disease",
+    "I-Disease"
+  ],
+  "cases": [
+    {
+      "document_id": "test:207",
+      "focus_start": 24,
+      "focus_end": 27,
+      "first_tag_mismatch": 26,
+      "error_types": [
+        "boundary",
+        "type"
+      ],
+      "gold_errors": [
+        {
+          "start": 24,
+          "end": 27,
+          "type": "Chemical",
+          "text": "mefenamic acid nephropathy",
+          "exact_sources": [],
+          "overlap_only_sources": [
+            "tag-DictCore-Chemical",
+            "tag-DictCore-Disease",
+            "tag-Organic Chemical",
+            "tag-Disease or Syndrome",
+            "tag-Acid",
+            "link-ExtractedPhrase"
+          ]
+        }
+      ],
+      "predicted_errors": [
+        {
+          "start": 24,
+          "end": 26,
+          "type": "Chemical",
+          "text": "mefenamic acid",
+          "exact_sources": [
+            "tag-DictCore-Chemical",
+            "tag-Organic Chemical",
+            "tag-Acid",
+            "link-ExtractedPhrase"
+          ],
+          "overlap_only_sources": []
+        },
+        {
+          "start": 26,
+          "end": 27,
+          "type": "Disease",
+          "text": "nephropathy",
+          "exact_sources": [
+            "tag-DictCore-Disease",
+            "tag-Disease or Syndrome"
+          ],
+          "overlap_only_sources": []
+        }
+      ],
+      "context": {
+        "start": 14,
+        "end": 37,
+        "tokens": [
+          "a",
+          "patient",
+          "with",
+          "severe",
+          "rheumatoid",
+          "arthritis",
+          "and",
+          "a",
+          "history",
+          "of",
+          "mefenamic",
+          "acid",
+          "nephropathy",
+          "in",
+          "whom",
+          "hyperkalemia",
+          "and",
+          "inappropriate",
+          "hypoaldosteronism",
+          "were",
+          "caused",
+          "by",
+          "both"
+        ],
+        "gold_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "I-Chemical",
+          "I-Chemical",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "I-Chemical",
+          "B-Disease",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 24,
+          "token": "mefenamic",
+          "oov": true,
+          "train_frequency": 0
+        },
+        {
+          "index": 25,
+          "token": "acid",
+          "oov": false,
+          "train_frequency": 81
+        },
+        {
+          "index": 26,
+          "token": "nephropathy",
+          "oov": false,
+          "train_frequency": 24
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [
+          [
+            24,
+            26,
+            "Chemical"
+          ]
+        ],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            26,
+            27,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [
+          [
+            24,
+            26,
+            "Chemical"
+          ]
+        ],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            26,
+            27,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [
+          [
+            24,
+            26,
+            "Chemical"
+          ]
+        ],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": [
+          [
+            24,
+            26,
+            "Chemical"
+          ]
+        ]
+      },
+      "possible_causes": [
+        "정답 범위와 유형에 정확히 일치하는 정보원 출력이 부족해 해당 경로의 방출 근거가 약했을 수 있습니다.",
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — 정답은 mefenamic acid nephropathy 전체를 Chemical로 묶었다. 네 정보원은 mefenamic acid만 Chemical로, 두 정보원은 nephropathy를 Disease로 표시했다. 모델 B도 nephropathy에서 새 질병 태그를 시작했다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "I-Chemical",
+            "current_tag": "I-Chemical",
+            "log_transition": -1.059584410456289,
+            "log_weak_observation_likelihood": -18.136603589494445
+          },
+          "selected_prediction": {
+            "previous_tag": "I-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -5.149388372502264,
+            "log_weak_observation_likelihood": -1.847690052816262
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "I-Chemical",
+            "current_tag": "I-Chemical",
+            "log_transition": -2.55955171585083,
+            "log_weak_observation_likelihood": -19.299755096435547
+          },
+          "selected_prediction": {
+            "previous_tag": "I-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -1.44620943069458,
+            "log_weak_observation_likelihood": -1.9194440841674805
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "I-Chemical",
+            "current_tag": "I-Chemical",
+            "log_transition": -2.667238712310791,
+            "log_weak_observation_likelihood": -28.11566162109375
+          },
+          "selected_prediction": {
+            "previous_tag": "I-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -4.359511375427246,
+            "log_weak_observation_likelihood": -0.09657377749681473
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:294",
+      "focus_start": 2,
+      "focus_end": 3,
+      "first_tag_mismatch": 2,
+      "error_types": [
+        "type"
+      ],
+      "gold_errors": [
+        {
+          "start": 2,
+          "end": 3,
+          "type": "Chemical",
+          "text": "DM-9384",
+          "exact_sources": [],
+          "overlap_only_sources": [
+            "tag-DictCore-Disease-Exact",
+            "link-PostHyphen",
+            "link-ExtractedPhrase"
+          ]
+        }
+      ],
+      "predicted_errors": [
+        {
+          "start": 2,
+          "end": 3,
+          "type": "Disease",
+          "text": "DM-9384",
+          "exact_sources": [
+            "tag-DictCore-Disease-Exact",
+            "link-PostHyphen",
+            "link-ExtractedPhrase"
+          ],
+          "overlap_only_sources": []
+        }
+      ],
+      "context": {
+        "start": 0,
+        "end": 13,
+        "tokens": [
+          "Nefiracetam",
+          "(",
+          "DM-9384",
+          ")",
+          "reverses",
+          "apomorphine-induced",
+          "amnesia",
+          "of",
+          "a",
+          "passive",
+          "avoidance",
+          "response",
+          ":"
+        ],
+        "gold_tags": [
+          "B-Chemical",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "B-Chemical",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "B-Chemical",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "B-Chemical",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 2,
+          "token": "DM-9384",
+          "oov": true,
+          "train_frequency": 0
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [],
+        "tag-DictCore-Disease-Exact": [
+          [
+            2,
+            3,
+            "Disease"
+          ]
+        ],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [
+          [
+            2,
+            3,
+            "Disease"
+          ]
+        ],
+        "link-ExtractedPhrase": [
+          [
+            2,
+            3,
+            "Disease"
+          ]
+        ]
+      },
+      "possible_causes": [
+        "정답 범위와 유형에 정확히 일치하는 정보원 출력이 부족해 해당 경로의 방출 근거가 약했을 수 있습니다.",
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — DM-9384는 Nefiracetam 뒤 괄호에 있고 정답은 Chemical이다. 토큰은 학습에 없었다. B의 전이는 Chemical 시작을 선호했으나 약한 라벨 관측의 로그우도는 Disease에서 -10.06, Chemical에서 -29.73으로 유형 판정을 반대 방향으로 밀었다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -3.057675240205966,
+            "log_weak_observation_likelihood": -27.87908447064762
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -3.6620617554898636,
+            "log_weak_observation_likelihood": -13.821420588075528
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -1.2645156383514404,
+            "log_weak_observation_likelihood": -29.72696304321289
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -5.480046272277832,
+            "log_weak_observation_likelihood": -10.05666732788086
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -2.3866260051727295,
+            "log_weak_observation_likelihood": -39.635982513427734
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -7.348415851593018,
+            "log_weak_observation_likelihood": -10.168913841247559
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:447",
+      "focus_start": 17,
+      "focus_end": 19,
+      "first_tag_mismatch": 17,
+      "error_types": [
+        "boundary"
+      ],
+      "gold_errors": [
+        {
+          "start": 18,
+          "end": 19,
+          "type": "Disease",
+          "text": "hypertension",
+          "exact_sources": [
+            "tag-DictCore-Disease"
+          ],
+          "overlap_only_sources": [
+            "tag-Disease or Syndrome"
+          ]
+        }
+      ],
+      "predicted_errors": [
+        {
+          "start": 17,
+          "end": 19,
+          "type": "Disease",
+          "text": "secondary hypertension",
+          "exact_sources": [
+            "tag-Disease or Syndrome"
+          ],
+          "overlap_only_sources": [
+            "tag-DictCore-Disease"
+          ]
+        }
+      ],
+      "context": {
+        "start": 7,
+        "end": 29,
+        "tokens": [
+          "A",
+          "case",
+          "of",
+          "branch",
+          "retinal",
+          "vein",
+          "occlusion",
+          "associated",
+          "with",
+          "fluoxetine-induced",
+          "secondary",
+          "hypertension",
+          "is",
+          "described",
+          ".",
+          "Although",
+          "an",
+          "infrequent",
+          "complication",
+          "of",
+          "selective",
+          "serotonin"
+        ],
+        "gold_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical"
+        ],
+        "predicted_tags": [
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "B-Disease",
+          "I-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "B-Chemical",
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "I-Chemical"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 17,
+          "token": "secondary",
+          "oov": false,
+          "train_frequency": 26
+        },
+        {
+          "index": 18,
+          "token": "hypertension",
+          "oov": false,
+          "train_frequency": 67
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            18,
+            19,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            17,
+            19,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "possible_causes": [
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — 두 정보원의 질병 경계가 다르다. DictCore-Disease는 정답인 hypertension을, Disease or Syndrome은 secondary hypertension을 표시했다. 모델도 secondary에서 질병을 시작해 한 단어 일찍 경계를 잡았다. 두 단어 모두 학습에서 관측됐다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "O",
+            "log_transition": -0.21749759186231807,
+            "log_weak_observation_likelihood": -8.130752808145859
+          },
+          "selected_prediction": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -2.7141990920166625,
+            "log_weak_observation_likelihood": -2.991891873232114
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "O",
+            "log_transition": -0.2788086235523224,
+            "log_weak_observation_likelihood": -9.523943901062012
+          },
+          "selected_prediction": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -1.4148941040039062,
+            "log_weak_observation_likelihood": -3.070517063140869
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "O",
+            "log_transition": -0.1677497923374176,
+            "log_weak_observation_likelihood": -6.6774115562438965
+          },
+          "selected_prediction": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -1.8725675344467163,
+            "log_weak_observation_likelihood": -0.6150660514831543
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:45",
+      "focus_start": 174,
+      "focus_end": 175,
+      "first_tag_mismatch": 174,
+      "error_types": [
+        "spurious"
+      ],
+      "gold_errors": [],
+      "predicted_errors": [
+        {
+          "start": 174,
+          "end": 175,
+          "type": "Disease",
+          "text": "thymus",
+          "exact_sources": [
+            "tag-Disease or Syndrome"
+          ],
+          "overlap_only_sources": []
+        }
+      ],
+      "context": {
+        "start": 164,
+        "end": 185,
+        "tokens": [
+          "Dexamethasone",
+          "significantly",
+          "increased",
+          "SBP",
+          "and",
+          "plasma",
+          "H2O2",
+          "level",
+          "and",
+          "decreased",
+          "thymus",
+          "and",
+          "body",
+          "weights",
+          ".",
+          "LF",
+          "lowered",
+          "(",
+          "P",
+          "<",
+          "0.01"
+        ],
+        "gold_tags": [
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 174,
+          "token": "thymus",
+          "oov": false,
+          "train_frequency": 2
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            174,
+            175,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "possible_causes": [
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — thymus and body weights라는 문맥에서 thymus에 질병 정답 표시는 없다. Disease or Syndrome 정보원은 이 토큰을 Disease로 표시했고 모델도 이를 채택했다. 질병 시작 전이의 로그 점수(-6.25)는 낮았지만 해당 유형의 관측 우도가 O보다 높았다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.07545262428069019,
+            "log_weak_observation_likelihood": -8.130752808145859
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -3.6620617554898636,
+            "log_weak_observation_likelihood": -2.991891873232114
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.004492072854191065,
+            "log_weak_observation_likelihood": -9.523943901062012
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -6.248705863952637,
+            "log_weak_observation_likelihood": -3.070517063140869
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.0025827880017459393,
+            "log_weak_observation_likelihood": -1.9924235343933105
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -6.773787975311279,
+            "log_weak_observation_likelihood": -2.0191540718078613
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:431",
+      "focus_start": 36,
+      "focus_end": 38,
+      "first_tag_mismatch": 36,
+      "error_types": [
+        "missed"
+      ],
+      "gold_errors": [
+        {
+          "start": 36,
+          "end": 38,
+          "type": "Chemical",
+          "text": "COX-2 inhibitors",
+          "exact_sources": [],
+          "overlap_only_sources": []
+        }
+      ],
+      "predicted_errors": [],
+      "context": {
+        "start": 26,
+        "end": 48,
+        "tokens": [
+          "The",
+          "risk",
+          "of",
+          "acute",
+          "myocardial",
+          "infarction",
+          "(",
+          "AMI",
+          ")",
+          "with",
+          "COX-2",
+          "inhibitors",
+          "may",
+          "offset",
+          "their",
+          "gastrointestinal",
+          "(",
+          "GI",
+          ")",
+          "benefit",
+          "compared",
+          "with"
+        ],
+        "gold_tags": [
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "I-Disease",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "B-Chemical",
+          "I-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "I-Disease",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 36,
+          "token": "COX-2",
+          "oov": false,
+          "train_frequency": 5
+        },
+        {
+          "index": 37,
+          "token": "inhibitors",
+          "oov": false,
+          "train_frequency": 39
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "possible_causes": [
+        "정답 범위와 유형에 정확히 일치하는 정보원 출력이 부족해 해당 경로의 방출 근거가 약했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — COX-2와 inhibitors는 학습에 각각 5회와 39회 등장했다. 두 단어를 모두 포함한 Chemical 정답을 정확히 표시한 정보원은 없었다. 첫 단어의 전이는 Chemical 시작에 유리했지만 관측 로그우도는 O에서 더 높았다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -3.057675240205966,
+            "log_weak_observation_likelihood": -3.720684004118178
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.07545262428069019,
+            "log_weak_observation_likelihood": -0.016881279927665315
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -0.5965110659599304,
+            "log_weak_observation_likelihood": -3.0245468616485596
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.8013350963592529,
+            "log_weak_observation_likelihood": -0.001214012736454606
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -0.8754994869232178,
+            "log_weak_observation_likelihood": -5.880857944488525
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.5421354174613953,
+            "log_weak_observation_likelihood": -0.004345641937106848
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:208",
+      "focus_start": 94,
+      "focus_end": 96,
+      "first_tag_mismatch": 95,
+      "error_types": [
+        "boundary",
+        "type"
+      ],
+      "gold_errors": [
+        {
+          "start": 94,
+          "end": 96,
+          "type": "Chemical",
+          "text": "5-FU cardiotoxicity",
+          "exact_sources": [],
+          "overlap_only_sources": [
+            "tag-DictCore-Chemical",
+            "tag-DictCore-Disease",
+            "link-HyphenatedPrefix",
+            "link-PostHyphen",
+            "link-ExtractedPhrase"
+          ]
+        }
+      ],
+      "predicted_errors": [
+        {
+          "start": 94,
+          "end": 95,
+          "type": "Chemical",
+          "text": "5-FU",
+          "exact_sources": [
+            "tag-DictCore-Chemical",
+            "link-HyphenatedPrefix",
+            "link-PostHyphen",
+            "link-ExtractedPhrase"
+          ],
+          "overlap_only_sources": []
+        },
+        {
+          "start": 95,
+          "end": 96,
+          "type": "Disease",
+          "text": "cardiotoxicity",
+          "exact_sources": [
+            "tag-DictCore-Disease"
+          ],
+          "overlap_only_sources": []
+        }
+      ],
+      "context": {
+        "start": 84,
+        "end": 106,
+        "tokens": [
+          "and",
+          "scintigraphic",
+          ")",
+          "of",
+          "these",
+          "patients",
+          "suggest",
+          "new",
+          "manifestations",
+          "of",
+          "5-FU",
+          "cardiotoxicity",
+          "that",
+          "may",
+          "be",
+          "influenced",
+          "by",
+          "CDDP",
+          ".",
+          "The",
+          "possible",
+          "pathophysiologic"
+        ],
+        "gold_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "I-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 94,
+          "token": "5-FU",
+          "oov": false,
+          "train_frequency": 14
+        },
+        {
+          "index": 95,
+          "token": "cardiotoxicity",
+          "oov": false,
+          "train_frequency": 14
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [
+          [
+            94,
+            95,
+            "Chemical"
+          ]
+        ],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            95,
+            96,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [
+          [
+            94,
+            95,
+            "Chemical"
+          ]
+        ],
+        "link-PostHyphen": [
+          [
+            94,
+            95,
+            "Chemical"
+          ]
+        ],
+        "link-ExtractedPhrase": [
+          [
+            94,
+            95,
+            "Chemical"
+          ]
+        ]
+      },
+      "possible_causes": [
+        "정답 범위와 유형에 정확히 일치하는 정보원 출력이 부족해 해당 경로의 방출 근거가 약했을 수 있습니다.",
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — 정답은 5-FU cardiotoxicity를 Chemical 하나로 묶었다. 네 정보원은 5-FU를 Chemical로, 질병 사전은 cardiotoxicity를 Disease로 표시했다. cardiotoxicity에서 B의 전이와 관측 우도 모두 질병을 새로 시작하는 쪽이 높아 예측이 둘로 나뉘었다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "I-Chemical",
+            "log_transition": -2.060953015753497,
+            "log_weak_observation_likelihood": -11.361997335945658
+          },
+          "selected_prediction": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -2.7141990920166625,
+            "log_weak_observation_likelihood": -1.5811039603521113
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "I-Chemical",
+            "log_transition": -10.589872360229492,
+            "log_weak_observation_likelihood": -11.584153175354004
+          },
+          "selected_prediction": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -0.054476890712976456,
+            "log_weak_observation_likelihood": -1.2715849876403809
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "I-Chemical",
+            "log_transition": -10.163043975830078,
+            "log_weak_observation_likelihood": -12.17291259765625
+          },
+          "selected_prediction": {
+            "previous_tag": "B-Chemical",
+            "current_tag": "B-Disease",
+            "log_transition": -0.3132301867008209,
+            "log_weak_observation_likelihood": -0.11453843861818314
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:249",
+      "focus_start": 36,
+      "focus_end": 37,
+      "first_tag_mismatch": 36,
+      "error_types": [
+        "type"
+      ],
+      "gold_errors": [
+        {
+          "start": 36,
+          "end": 37,
+          "type": "Chemical",
+          "text": "CPDD",
+          "exact_sources": [],
+          "overlap_only_sources": [
+            "tag-Disease or Syndrome"
+          ]
+        }
+      ],
+      "predicted_errors": [
+        {
+          "start": 36,
+          "end": 37,
+          "type": "Disease",
+          "text": "CPDD",
+          "exact_sources": [
+            "tag-Disease or Syndrome"
+          ],
+          "overlap_only_sources": []
+        }
+      ],
+      "context": {
+        "start": 26,
+        "end": 47,
+        "tokens": [
+          "ovarian",
+          "cancer",
+          "were",
+          "treated",
+          "with",
+          "a",
+          "combination",
+          "of",
+          "cisplatinum",
+          "(",
+          "CPDD",
+          ")",
+          ",",
+          "50",
+          "mg/m2",
+          ",",
+          "adriamycin",
+          ",",
+          "30",
+          "mg/m2",
+          ","
+        ],
+        "gold_tags": [
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 36,
+          "token": "CPDD",
+          "oov": true,
+          "train_frequency": 0
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            36,
+            37,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "possible_causes": [
+        "정답 범위와 유형에 정확히 일치하는 정보원 출력이 부족해 해당 경로의 방출 근거가 약했을 수 있습니다.",
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — cisplatinum 뒤 괄호 안 CPDD의 정답은 Chemical이다. 이 약어는 학습에 없었고 Disease or Syndrome 정보원은 Disease를 출력했다. B의 전이는 Chemical에 유리했지만 관측 우도는 Disease에서 높았고, 최종 결과는 Disease였다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -3.057675240205966,
+            "log_weak_observation_likelihood": -9.665323677046107
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -3.6620617554898636,
+            "log_weak_observation_likelihood": -2.991891873232114
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -2.6375670433044434,
+            "log_weak_observation_likelihood": -9.091973304748535
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -5.933473587036133,
+            "log_weak_observation_likelihood": -3.070517063140869
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -4.5976996421813965,
+            "log_weak_observation_likelihood": -9.241910934448242
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -4.5108442306518555,
+            "log_weak_observation_likelihood": -3.5462825298309326
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:309",
+      "focus_start": 102,
+      "focus_end": 104,
+      "first_tag_mismatch": 102,
+      "error_types": [
+        "boundary"
+      ],
+      "gold_errors": [
+        {
+          "start": 103,
+          "end": 104,
+          "type": "Disease",
+          "text": "dehydration",
+          "exact_sources": [
+            "tag-DictCore-Disease"
+          ],
+          "overlap_only_sources": [
+            "tag-Disease or Syndrome"
+          ]
+        }
+      ],
+      "predicted_errors": [
+        {
+          "start": 102,
+          "end": 104,
+          "type": "Disease",
+          "text": "hyperosmolar dehydration",
+          "exact_sources": [
+            "tag-Disease or Syndrome"
+          ],
+          "overlap_only_sources": [
+            "tag-DictCore-Disease"
+          ]
+        }
+      ],
+      "context": {
+        "start": 92,
+        "end": 105,
+        "tokens": [
+          "polyuria",
+          "due",
+          "to",
+          "nephrogenic",
+          "diabetes",
+          "insipidus",
+          "was",
+          "sufficient",
+          "to",
+          "precipitate",
+          "hyperosmolar",
+          "dehydration",
+          "."
+        ],
+        "gold_tags": [
+          "B-Disease",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "O"
+        ],
+        "predicted_tags": [
+          "B-Disease",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 102,
+          "token": "hyperosmolar",
+          "oov": true,
+          "train_frequency": 0
+        },
+        {
+          "index": 103,
+          "token": "dehydration",
+          "oov": true,
+          "train_frequency": 1
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            103,
+            104,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            102,
+            104,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "possible_causes": [
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — DictCore-Disease는 정답 dehydration만 표시했고 Disease or Syndrome은 hyperosmolar까지 포함했다. 모델은 긴 범위를 택했다. 첫 단어 hyperosmolar는 학습 빈도가 0이었고, 이 위치의 전이와 관측 우도가 모두 질병 시작에 유리했다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.07545262428069019,
+            "log_weak_observation_likelihood": -8.130752808145859
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -3.6620617554898636,
+            "log_weak_observation_likelihood": -2.991891873232114
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -3.180380344390869,
+            "log_weak_observation_likelihood": -9.523943901062012
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -0.052430156618356705,
+            "log_weak_observation_likelihood": -3.070517063140869
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -1.9407049417495728,
+            "log_weak_observation_likelihood": -4.2270965576171875
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -0.18782135844230652,
+            "log_weak_observation_likelihood": -3.5930404663085938
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:148",
+      "focus_start": 36,
+      "focus_end": 38,
+      "first_tag_mismatch": 36,
+      "error_types": [
+        "spurious"
+      ],
+      "gold_errors": [],
+      "predicted_errors": [
+        {
+          "start": 36,
+          "end": 38,
+          "type": "Chemical",
+          "text": "psychotropic drugs",
+          "exact_sources": [
+            "tag-DictCore-Chemical",
+            "link-ExtractedPhrase"
+          ],
+          "overlap_only_sources": []
+        }
+      ],
+      "context": {
+        "start": 26,
+        "end": 48,
+        "tokens": [
+          "we",
+          "present",
+          "four",
+          "patients",
+          "treated",
+          "with",
+          "a",
+          "combination",
+          "of",
+          "different",
+          "psychotropic",
+          "drugs",
+          ",",
+          "in",
+          "whom",
+          "asterixis",
+          "was",
+          "triggered",
+          "either",
+          "by",
+          "adding",
+          "carbamazepine"
+        ],
+        "gold_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical"
+        ],
+        "predicted_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical",
+          "I-Chemical",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Chemical"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 36,
+          "token": "psychotropic",
+          "oov": true,
+          "train_frequency": 0
+        },
+        {
+          "index": 37,
+          "token": "drugs",
+          "oov": false,
+          "train_frequency": 80
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [
+          [
+            36,
+            38,
+            "Chemical"
+          ]
+        ],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": [
+          [
+            36,
+            38,
+            "Chemical"
+          ]
+        ]
+      },
+      "possible_causes": [
+        "일부 정보원의 범위와 유형이 잘못된 예측과 일치해 그 경로를 지지했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — 원문에는 psychotropic drugs가 약물군을 가리키는 표현으로 등장하지만 이 위치에는 Chemical 정답이 없다. 사전과 구 연결 규칙이 두 단어 전체를 Chemical로 표시했고 모델도 같은 범위를 출력했다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.07545262428069019,
+            "log_weak_observation_likelihood": -20.400574190349644
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -3.057675240205966,
+            "log_weak_observation_likelihood": -3.3185354676266368
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.08566412329673767,
+            "log_weak_observation_likelihood": -22.309478759765625
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -2.8617630004882812,
+            "log_weak_observation_likelihood": -3.4438624382019043
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.12727993726730347,
+            "log_weak_observation_likelihood": -33.797245025634766
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "B-Chemical",
+            "log_transition": -2.485034942626953,
+            "log_weak_observation_likelihood": -3.65033221244812
+          }
+        }
+      }
+    },
+    {
+      "document_id": "test:58",
+      "focus_start": 118,
+      "focus_end": 119,
+      "first_tag_mismatch": 118,
+      "error_types": [
+        "missed"
+      ],
+      "gold_errors": [
+        {
+          "start": 118,
+          "end": 119,
+          "type": "Disease",
+          "text": "allodynia",
+          "exact_sources": [],
+          "overlap_only_sources": []
+        }
+      ],
+      "predicted_errors": [],
+      "context": {
+        "start": 108,
+        "end": 129,
+        "tokens": [
+          ")",
+          "and",
+          "brush",
+          "strokes",
+          ".",
+          "Areas",
+          "of",
+          "secondary",
+          "hyperalgesia",
+          "and",
+          "allodynia",
+          "were",
+          "quantified",
+          "immediately",
+          "after",
+          "injection",
+          "and",
+          "after",
+          "15",
+          ",",
+          "30"
+        ],
+        "gold_tags": [
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ],
+        "predicted_tags": [
+          "O",
+          "O",
+          "B-Chemical",
+          "B-Disease",
+          "O",
+          "O",
+          "O",
+          "B-Disease",
+          "I-Disease",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "affected_tokens": [
+        {
+          "index": 118,
+          "token": "allodynia",
+          "oov": true,
+          "train_frequency": 0
+        }
+      ],
+      "weak_spans_overlapping_focus_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "possible_causes": [
+        "정답 범위와 유형에 정확히 일치하는 정보원 출력이 부족해 해당 경로의 방출 근거가 약했을 수 있습니다."
+      ],
+      "manual_review": "Codex 검토 — allodynia는 학습 빈도 0인 Disease 정답이며 이 범위와 유형에 정확히 일치한 정보원이 없었다. B의 전이 점수는 질병 시작을 선호했으나 관측 우도는 O에서 높았고, 모델이 이 개체를 놓쳤다.",
+      "local_log_factors_at_first_tag_mismatch": {
+        "A": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -3.6620617554898636,
+            "log_weak_observation_likelihood": -2.7253057807679646
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.07545262428069019,
+            "log_weak_observation_likelihood": -0.016881279927665315
+          }
+        },
+        "B": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -0.34290918707847595,
+            "log_weak_observation_likelihood": -2.4226579666137695
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -1.2411003112792969,
+            "log_weak_observation_likelihood": -0.001214012736454606
+          }
+        },
+        "C": {
+          "gold": {
+            "previous_tag": "O",
+            "current_tag": "B-Disease",
+            "log_transition": -1.1967777013778687,
+            "log_weak_observation_likelihood": -4.828029155731201
+          },
+          "selected_prediction": {
+            "previous_tag": "O",
+            "current_tag": "O",
+            "log_transition": -0.36220839619636536,
+            "log_weak_observation_likelihood": -0.003927058540284634
+          }
+        }
+      }
+    }
+  ],
+  "model": "B",
+  "checkpoint_sha256": "e2a1e2662626a149876f65cdb105d863345ec5794636a38a186f7630f6c01991",
+  "test_sha256": "75d2782cae876909654d76b1b888c7df8dd60b3c738c70b16050c122099e47ae",
+  "device": "cpu",
+  "embedding_encoder": {
+    "cache_version": 1,
+    "checkpoint": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+    "chunking": "nonoverlapping_whole_words",
+    "dtype": "float32",
+    "empty_or_oversized_word": "unk",
+    "hidden_size": 768,
+    "layer": "last",
+    "max_positions": 512,
+    "model": "allenai/scibert_scivocab_uncased",
+    "pooling": "first_subword",
+    "tokenizers_version": "0.22.2",
+    "torch_version": "2.13.0+cpu",
+    "transformers_version": "4.57.6"
+  },
+  "saved_test_exact_match": {
+    "tp": 7934,
+    "fp": 729,
+    "fn": 1785,
+    "precision": 0.9158490130439801,
+    "recall": 0.8163391295400761,
+    "f1": 0.8632357741268633
+  },
+  "matches_saved_test_counts": true,
+  "figures": {
+    "files": [
+      "transition_means.png",
+      "transition_examples.png",
+      "emissions_C_by_source.png",
+      "entity_f1.png"
+    ],
+    "documents": 500,
+    "tokens": 112315,
+    "mean_weighting": "equal weight per unpadded original test token",
+    "examples": [
+      {
+        "document_id": "test:207",
+        "token_index": 26,
+        "token": "nephropathy"
+      },
+      {
+        "document_id": "test:294",
+        "token_index": 2,
+        "token": "DM-9384"
+      }
+    ]
+  }
+}

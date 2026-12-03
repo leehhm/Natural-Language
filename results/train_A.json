@@ -1,0 +1,20 @@
+{
+  "model": "A",
+  "epochs": 10,
+  "train_documents": 500,
+  "initialization": "weak-label span consensus",
+  "pseudocount": 1,
+  "em_log_likelihood_before_each_update": [
+    -73714.32819655917,
+    -72819.78632322766,
+    -71909.59604922602,
+    -71544.24528705569,
+    -71508.15062191611,
+    -71482.81889057998,
+    -71443.43959706508,
+    -71380.97034783929,
+    -71286.34141735421,
+    -71155.88805079003
+  ],
+  "train_sha256": "39bcbebac5ab8a01fcc60385303c2447caa6c67f454d08b777625bdde5400c01"
+}

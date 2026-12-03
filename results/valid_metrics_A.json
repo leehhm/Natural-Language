@@ -1,0 +1,64 @@
+{
+  "model": "A",
+  "split": "valid",
+  "documents": 500,
+  "checkpoint_sha256": "533841a4f97cfe5828b2ca0a7a99cfe065cdc1a39477efdebbec658f9af70180",
+  "split_sha256": "ec471df88e7b63d2a64ed35150d73c55af86652a940c54341dc2da95d71f680a",
+  "vocab_sha256": "c154163e94f3fd5165f10ffabed9e718b0e792184986180c505a80cc0aad9014",
+  "all": {
+    "tp": 6167,
+    "fp": 503,
+    "fn": 3341,
+    "precision": 0.9245877061469265,
+    "recall": 0.6486116954143879,
+    "f1": 0.762393373717394
+  },
+  "Chemical": {
+    "tp": 4181,
+    "fp": 283,
+    "fn": 1105,
+    "precision": 0.9366039426523297,
+    "recall": 0.7909572455542944,
+    "f1": 0.8576410256410256
+  },
+  "Disease": {
+    "tp": 1986,
+    "fp": 220,
+    "fn": 2236,
+    "precision": 0.900271985494107,
+    "recall": 0.4703931785883467,
+    "f1": 0.6179215930304915
+  },
+  "oov_entity": {
+    "tp": 2125,
+    "fp": 203,
+    "fn": 1393,
+    "precision": 0.9128006872852233,
+    "recall": 0.6040363843092666,
+    "f1": 0.7269928156004105
+  },
+  "iv_entity": {
+    "tp": 4042,
+    "fp": 300,
+    "fn": 1948,
+    "precision": 0.930907415937356,
+    "recall": 0.6747913188647746,
+    "f1": 0.7824235385210995
+  },
+  "tokens": 106713,
+  "token_accuracy": 0.953801317552688,
+  "oov_tokens": 11963,
+  "oov_token_accuracy": 0.8630778232884728,
+  "source_coverage": {
+    "covered": {
+      "gold": 7692,
+      "tp": 6167,
+      "recall": 0.8017420696827873
+    },
+    "uncovered": {
+      "gold": 1816,
+      "tp": 0,
+      "recall": 0.0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# The frozen experiment records byte-level SHA-256 digests of these artifacts.
+/results/** -text
+/vocab.json -text
+/new_inputs.json -text
+/models/*.npz binary
+/models/*.pt binary
+/report.pdf binary

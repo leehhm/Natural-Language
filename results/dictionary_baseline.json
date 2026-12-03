@@ -1,0 +1,260 @@
+{
+  "primary_variant": "training_vocabulary",
+  "training_supervision": "Chemical and Disease gold spans from the training split only",
+  "matching": "Lowercase token tuples, greedy leftmost longest nonoverlapping match. Ambiguous types use the most frequent training label, then alphabetical order.",
+  "vocabulary_policy": {
+    "training_vocabulary": "Every token in the entry occurs in vocab.json.",
+    "all_training_mentions": "Every observed training mention is eligible, including rare tokens."
+  },
+  "input_sha256": {
+    "train": "39bcbebac5ab8a01fcc60385303c2447caa6c67f454d08b777625bdde5400c01",
+    "valid": "ec471df88e7b63d2a64ed35150d73c55af86652a940c54341dc2da95d71f680a",
+    "test": "75d2782cae876909654d76b1b888c7df8dd60b3c738c70b16050c122099e47ae",
+    "vocab": "c154163e94f3fd5165f10ffabed9e718b0e792184986180c505a80cc0aad9014",
+    "data_stats": "4a5535e9b2c23d2db3eeb2bd21e9a99c67538e8f8cde5b48da41f01ed3ac7782"
+  },
+  "variants": {
+    "training_vocabulary": {
+      "entries": 1885,
+      "valid": {
+        "documents": 500,
+        "all": {
+          "tp": 5159,
+          "fp": 1681,
+          "fn": 4349,
+          "precision": 0.7542397660818714,
+          "recall": 0.5425957088767354,
+          "f1": 0.6311475409836066
+        },
+        "Chemical": {
+          "tp": 2809,
+          "fp": 886,
+          "fn": 2477,
+          "precision": 0.7602165087956698,
+          "recall": 0.5314037079076807,
+          "f1": 0.625542812604387
+        },
+        "Disease": {
+          "tp": 2350,
+          "fp": 795,
+          "fn": 1872,
+          "precision": 0.7472178060413355,
+          "recall": 0.556608242539081,
+          "f1": 0.637980181892222
+        },
+        "oov_entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3518,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "iv_entity": {
+          "tp": 5159,
+          "fp": 1681,
+          "fn": 831,
+          "precision": 0.7542397660818714,
+          "recall": 0.8612687813021703,
+          "f1": 0.8042088854247856
+        },
+        "tokens": 106713,
+        "token_accuracy": 0.9293900461986825,
+        "oov_tokens": 11963,
+        "oov_token_accuracy": 0.6866170692969991,
+        "source_coverage": {
+          "covered": {
+            "gold": 7692,
+            "tp": 5007,
+            "recall": 0.6509360374414976
+          },
+          "uncovered": {
+            "gold": 1816,
+            "tp": 152,
+            "recall": 0.08370044052863436
+          }
+        }
+      },
+      "test": {
+        "documents": 500,
+        "all": {
+          "tp": 5239,
+          "fp": 1633,
+          "fn": 4480,
+          "precision": 0.7623690337601863,
+          "recall": 0.5390472270809754,
+          "f1": 0.6315472243987704
+        },
+        "Chemical": {
+          "tp": 2706,
+          "fp": 808,
+          "fn": 2608,
+          "precision": 0.7700626067159931,
+          "recall": 0.5092209258562288,
+          "f1": 0.613049388309923
+        },
+        "Disease": {
+          "tp": 2533,
+          "fp": 825,
+          "fn": 1872,
+          "precision": 0.7543180464562239,
+          "recall": 0.5750283768444949,
+          "f1": 0.652582764395208
+        },
+        "oov_entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3675,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "iv_entity": {
+          "tp": 5239,
+          "fp": 1633,
+          "fn": 805,
+          "precision": 0.7623690337601863,
+          "recall": 0.8668100595632032,
+          "f1": 0.8112418705481573
+        },
+        "tokens": 112315,
+        "token_accuracy": 0.9336241819881583,
+        "oov_tokens": 12941,
+        "oov_token_accuracy": 0.6995595394482652,
+        "source_coverage": {
+          "covered": {
+            "gold": 7718,
+            "tp": 5036,
+            "recall": 0.652500647836227
+          },
+          "uncovered": {
+            "gold": 2001,
+            "tp": 203,
+            "recall": 0.10144927536231885
+          }
+        }
+      }
+    },
+    "all_training_mentions": {
+      "entries": 2754,
+      "valid": {
+        "documents": 500,
+        "all": {
+          "tp": 5621,
+          "fp": 1745,
+          "fn": 3887,
+          "precision": 0.763100733098018,
+          "recall": 0.5911863693731595,
+          "f1": 0.666232073011734
+        },
+        "Chemical": {
+          "tp": 3083,
+          "fp": 906,
+          "fn": 2203,
+          "precision": 0.7728754073702683,
+          "recall": 0.5832387438516837,
+          "f1": 0.6647978436657682
+        },
+        "Disease": {
+          "tp": 2538,
+          "fp": 839,
+          "fn": 1684,
+          "precision": 0.7515546342907906,
+          "recall": 0.6011369019422075,
+          "f1": 0.6679826292933281
+        },
+        "oov_entity": {
+          "tp": 462,
+          "fp": 76,
+          "fn": 3056,
+          "precision": 0.8587360594795539,
+          "recall": 0.1313246162592382,
+          "f1": 0.22781065088757396
+        },
+        "iv_entity": {
+          "tp": 5159,
+          "fp": 1669,
+          "fn": 831,
+          "precision": 0.7555653192735794,
+          "recall": 0.8612687813021703,
+          "f1": 0.8049617725074114
+        },
+        "tokens": 106713,
+        "token_accuracy": 0.9342348167514736,
+        "oov_tokens": 11963,
+        "oov_token_accuracy": 0.7264900108668394,
+        "source_coverage": {
+          "covered": {
+            "gold": 7692,
+            "tp": 5425,
+            "recall": 0.7052782111284451
+          },
+          "uncovered": {
+            "gold": 1816,
+            "tp": 196,
+            "recall": 0.10792951541850221
+          }
+        }
+      },
+      "test": {
+        "documents": 500,
+        "all": {
+          "tp": 5679,
+          "fp": 1669,
+          "fn": 4040,
+          "precision": 0.7728633641807294,
+          "recall": 0.5843193744212367,
+          "f1": 0.6654948145544032
+        },
+        "Chemical": {
+          "tp": 2957,
+          "fp": 815,
+          "fn": 2357,
+          "precision": 0.7839342523860021,
+          "recall": 0.5564546480993602,
+          "f1": 0.650891481399956
+        },
+        "Disease": {
+          "tp": 2722,
+          "fp": 854,
+          "fn": 1683,
+          "precision": 0.7611856823266219,
+          "recall": 0.6179341657207719,
+          "f1": 0.6821200350833229
+        },
+        "oov_entity": {
+          "tp": 443,
+          "fp": 42,
+          "fn": 3232,
+          "precision": 0.9134020618556701,
+          "recall": 0.12054421768707484,
+          "f1": 0.21298076923076922
+        },
+        "iv_entity": {
+          "tp": 5236,
+          "fp": 1627,
+          "fn": 808,
+          "precision": 0.7629316625382486,
+          "recall": 0.8663136995367307,
+          "f1": 0.8113426822654374
+        },
+        "tokens": 112315,
+        "token_accuracy": 0.9380759471130303,
+        "oov_tokens": 12941,
+        "oov_token_accuracy": 0.7338690982149757,
+        "source_coverage": {
+          "covered": {
+            "gold": 7718,
+            "tp": 5398,
+            "recall": 0.6994039906711583
+          },
+          "uncovered": {
+            "gold": 2001,
+            "tp": 281,
+            "recall": 0.14042978510744628
+          }
+        }
+      }
+    }
+  }
+}

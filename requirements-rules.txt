@@ -1,0 +1,6 @@
+# Original BC5CDR rule runner, separate 64-bit Python 3.9 environment.
+numpy==1.23.5
+spacy==2.3.9
+pytokenizations==0.8.4
+nltk==3.9.1
+en-core-web-sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-2.3.1/en_core_web_sm-2.3.1.tar.gz

@@ -1,0 +1,650 @@
+{
+  "model": "B",
+  "checkpoint_sha256": "e2a1e2662626a149876f65cdb105d863345ec5794636a38a186f7630f6c01991",
+  "device": "cpu",
+  "embedding_encoder": {
+    "cache_version": 1,
+    "checkpoint": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+    "chunking": "nonoverlapping_whole_words",
+    "dtype": "float32",
+    "empty_or_oversized_word": "unk",
+    "hidden_size": 768,
+    "layer": "last",
+    "max_positions": 512,
+    "model": "allenai/scibert_scivocab_uncased",
+    "pooling": "first_subword",
+    "tokenizers_version": "0.22.2",
+    "torch_version": "2.13.0+cpu",
+    "transformers_version": "4.57.6"
+  },
+  "sources": [
+    "tag-DictCore-Chemical",
+    "tag-DictCore-Chemical-Exact",
+    "tag-DictCore-Disease",
+    "tag-DictCore-Disease-Exact",
+    "tag-Element, Ion, or Isotope",
+    "tag-Organic Chemical",
+    "tag-Antibiotic",
+    "tag-Disease or Syndrome",
+    "tag-BodyTerms",
+    "tag-Acronyms",
+    "tag-Damage",
+    "tag-Disease",
+    "tag-Disorder",
+    "tag-Lesion",
+    "tag-Syndrome",
+    "tag-ChemicalSuffixes",
+    "tag-CancerLike",
+    "tag-DiseaseSuffixes",
+    "tag-DiseasePrefixes",
+    "tag-Induced",
+    "tag-Vitamin",
+    "tag-Acid",
+    "tag-OtherPOS",
+    "tag-StopWords",
+    "tag-CommonOther",
+    "tag-Punctuation",
+    "link-PossessivePhrase",
+    "link-HyphenatedPrefix",
+    "link-PostHyphen",
+    "link-ExtractedPhrase"
+  ],
+  "input_sha256": "eeac8d9c8448f14fd688298020636dc3885573ee7cac207754bfb88a26299e80",
+  "predictions": [
+    {
+      "id": "new:0",
+      "text": "The patient developed nausea after taking aspirin.",
+      "tokens": [
+        "The",
+        "patient",
+        "developed",
+        "nausea",
+        "after",
+        "taking",
+        "aspirin",
+        "."
+      ],
+      "weak_spans_by_source": {
+        "tag-DictCore-Chemical": [
+          [
+            6,
+            7,
+            "Chemical"
+          ]
+        ],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            3,
+            4,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [
+          [
+            6,
+            7,
+            "Chemical"
+          ]
+        ],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "predicted_tags": [
+        "O",
+        "O",
+        "O",
+        "B-Disease",
+        "O",
+        "O",
+        "B-Chemical",
+        "O"
+      ],
+      "entities": [
+        {
+          "start": 3,
+          "end_exclusive": 4,
+          "type": "Disease",
+          "text": "nausea"
+        },
+        {
+          "start": 6,
+          "end_exclusive": 7,
+          "type": "Chemical",
+          "text": "aspirin"
+        }
+      ],
+      "oov_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "new:1",
+      "text": "Metformin was prescribed to patients with type 2 diabetes.",
+      "tokens": [
+        "Metformin",
+        "was",
+        "prescribed",
+        "to",
+        "patients",
+        "with",
+        "type",
+        "2",
+        "diabetes",
+        "."
+      ],
+      "weak_spans_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            8,
+            9,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [
+          [
+            0,
+            1,
+            "Chemical"
+          ]
+        ],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            6,
+            9,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": [
+          [
+            6,
+            9,
+            "Disease"
+          ]
+        ]
+      },
+      "predicted_tags": [
+        "B-Chemical",
+        "O",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-Disease",
+        "I-Disease",
+        "I-Disease",
+        "O"
+      ],
+      "entities": [
+        {
+          "start": 0,
+          "end_exclusive": 1,
+          "type": "Chemical",
+          "text": "Metformin"
+        },
+        {
+          "start": 6,
+          "end_exclusive": 9,
+          "type": "Disease",
+          "text": "type 2 diabetes"
+        }
+      ],
+      "oov_flags": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "new:2",
+      "text": "Ibuprofen and acetaminophen were administered to relieve headache and fever.",
+      "tokens": [
+        "Ibuprofen",
+        "and",
+        "acetaminophen",
+        "were",
+        "administered",
+        "to",
+        "relieve",
+        "headache",
+        "and",
+        "fever",
+        "."
+      ],
+      "weak_spans_by_source": {
+        "tag-DictCore-Chemical": [
+          [
+            0,
+            1,
+            "Chemical"
+          ],
+          [
+            2,
+            3,
+            "Chemical"
+          ]
+        ],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            7,
+            8,
+            "Disease"
+          ],
+          [
+            9,
+            10,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [
+          [
+            0,
+            1,
+            "Chemical"
+          ],
+          [
+            2,
+            3,
+            "Chemical"
+          ]
+        ],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "predicted_tags": [
+        "B-Chemical",
+        "O",
+        "B-Chemical",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-Disease",
+        "O",
+        "B-Disease",
+        "O"
+      ],
+      "entities": [
+        {
+          "start": 0,
+          "end_exclusive": 1,
+          "type": "Chemical",
+          "text": "Ibuprofen"
+        },
+        {
+          "start": 2,
+          "end_exclusive": 3,
+          "type": "Chemical",
+          "text": "acetaminophen"
+        },
+        {
+          "start": 7,
+          "end_exclusive": 8,
+          "type": "Disease",
+          "text": "headache"
+        },
+        {
+          "start": 9,
+          "end_exclusive": 10,
+          "type": "Disease",
+          "text": "fever"
+        }
+      ],
+      "oov_flags": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "new:3",
+      "text": "Patients with glioblastoma were treated with temozolomide.",
+      "tokens": [
+        "Patients",
+        "with",
+        "glioblastoma",
+        "were",
+        "treated",
+        "with",
+        "temozolomide",
+        "."
+      ],
+      "weak_spans_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            2,
+            3,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [
+          [
+            6,
+            7,
+            "Chemical"
+          ]
+        ],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [],
+        "tag-BodyTerms": [],
+        "tag-Acronyms": [],
+        "tag-Damage": [],
+        "tag-Disease": [],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [
+          [
+            6,
+            7,
+            "Chemical"
+          ]
+        ],
+        "tag-CancerLike": [
+          [
+            2,
+            3,
+            "Disease"
+          ]
+        ],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": []
+      },
+      "predicted_tags": [
+        "O",
+        "O",
+        "B-Disease",
+        "O",
+        "O",
+        "O",
+        "B-Chemical",
+        "O"
+      ],
+      "entities": [
+        {
+          "start": 2,
+          "end_exclusive": 3,
+          "type": "Disease",
+          "text": "glioblastoma"
+        },
+        {
+          "start": 6,
+          "end_exclusive": 7,
+          "type": "Chemical",
+          "text": "temozolomide"
+        }
+      ],
+      "oov_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "new:4",
+      "text": "Chronic kidney disease (CKD) may progress to renal failure.",
+      "tokens": [
+        "Chronic",
+        "kidney",
+        "disease",
+        "(",
+        "CKD",
+        ")",
+        "may",
+        "progress",
+        "to",
+        "renal",
+        "failure",
+        "."
+      ],
+      "weak_spans_by_source": {
+        "tag-DictCore-Chemical": [],
+        "tag-DictCore-Chemical-Exact": [],
+        "tag-DictCore-Disease": [
+          [
+            1,
+            3,
+            "Disease"
+          ],
+          [
+            9,
+            11,
+            "Disease"
+          ]
+        ],
+        "tag-DictCore-Disease-Exact": [],
+        "tag-Element, Ion, or Isotope": [],
+        "tag-Organic Chemical": [],
+        "tag-Antibiotic": [],
+        "tag-Disease or Syndrome": [
+          [
+            1,
+            3,
+            "Disease"
+          ],
+          [
+            9,
+            11,
+            "Disease"
+          ]
+        ],
+        "tag-BodyTerms": [
+          [
+            1,
+            3,
+            "Disease"
+          ]
+        ],
+        "tag-Acronyms": [
+          [
+            4,
+            5,
+            "Disease"
+          ]
+        ],
+        "tag-Damage": [],
+        "tag-Disease": [
+          [
+            1,
+            3,
+            "Disease"
+          ]
+        ],
+        "tag-Disorder": [],
+        "tag-Lesion": [],
+        "tag-Syndrome": [],
+        "tag-ChemicalSuffixes": [],
+        "tag-CancerLike": [],
+        "tag-DiseaseSuffixes": [],
+        "tag-DiseasePrefixes": [],
+        "tag-Induced": [],
+        "tag-Vitamin": [],
+        "tag-Acid": [],
+        "tag-OtherPOS": [],
+        "tag-StopWords": [],
+        "tag-CommonOther": [],
+        "tag-Punctuation": [],
+        "link-PossessivePhrase": [],
+        "link-HyphenatedPrefix": [],
+        "link-PostHyphen": [],
+        "link-ExtractedPhrase": [
+          [
+            0,
+            3,
+            "Disease"
+          ],
+          [
+            9,
+            11,
+            "Disease"
+          ]
+        ]
+      },
+      "predicted_tags": [
+        "B-Disease",
+        "I-Disease",
+        "I-Disease",
+        "O",
+        "B-Disease",
+        "O",
+        "O",
+        "O",
+        "O",
+        "B-Disease",
+        "I-Disease",
+        "O"
+      ],
+      "entities": [
+        {
+          "start": 0,
+          "end_exclusive": 3,
+          "type": "Disease",
+          "text": "Chronic kidney disease"
+        },
+        {
+          "start": 4,
+          "end_exclusive": 5,
+          "type": "Disease",
+          "text": "CKD"
+        },
+        {
+          "start": 9,
+          "end_exclusive": 11,
+          "type": "Disease",
+          "text": "renal failure"
+        }
+      ],
+      "oov_flags": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ]
+}
